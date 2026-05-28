@@ -1,0 +1,23 @@
+name: mapa_checkin
+description: App de mapa com OpenStreetMap
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^7.0.0           # OpenStreetMap para Flutter
+  latlong2: ^0.9.0              # Para coordenadas
+  geolocator: ^13.0.1           # Para localização
+  permission_handler: ^11.3.1   # Para permissões
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
